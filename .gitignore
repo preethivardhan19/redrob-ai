@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Challenge data is large and should be supplied separately.
+data/raw/
+*.zip
+
+# Local analysis scratch files.
+*.log
+tmp/
+outputs/*.inspect.ndjson

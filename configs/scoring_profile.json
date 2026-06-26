@@ -1,0 +1,15 @@
+{
+  "candidate_pool": "data/raw/[PUB] India_runs_data_and_ai_challenge/India_runs_data_and_ai_challenge/candidates.jsonl",
+  "submission_path": "outputs/team_h2s.csv",
+  "top_k": 100,
+  "weights": {
+    "title_fit": 0.16,
+    "experience_fit": 0.10,
+    "career_evidence": 0.24,
+    "skills_fit": 0.16,
+    "company_context": 0.10,
+    "behavioral": 0.14,
+    "location": 0.06,
+    "risk_penalty": 0.18
+  }
+}

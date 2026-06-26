@@ -1,0 +1,22 @@
+team_name: H2S
+participant_id: team_h2s
+submission_file: outputs/team_h2s.csv
+github_repo: TODO_ADD_GITHUB_REPO_URL
+sandbox_link: TODO_ADD_SANDBOX_LINK
+approach_deck_pdf: outputs/redrob_ranker_approach.pdf
+ranking_runtime_environment:
+  language: Python 3
+  dependencies: Python standard library only
+  cpu_only: true
+  network_required_during_ranking: false
+  gpu_required: false
+method_summary: >
+  Deterministic hybrid feature ranker that combines role fit, production
+  retrieval/ranking evidence, skill quality, product-company context,
+  behavioral availability, location logistics, and honeypot-style risk
+  penalties. It streams candidates.jsonl and writes a validator-compatible
+  top-100 CSV with grounded reasoning.
+ai_tools_declaration: >
+  AI assistance was used during development for code generation, documentation,
+  and deck drafting. The submitted ranking step itself is deterministic,
+  CPU-only, and does not call external AI APIs.
