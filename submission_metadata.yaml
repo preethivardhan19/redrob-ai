@@ -1,7 +1,7 @@
 team_name: H2S
 participant_id: team_h2s
 submission_file: outputs/team_h2s.csv
-github_repo: TODO_ADD_GITHUB_REPO_URL
+github_repo: https://github.com/preethivardhan19/redrob-ai
 sandbox_link: TODO_ADD_SANDBOX_LINK
 approach_deck_pdf: outputs/redrob_ranker_approach.pdf
 ranking_runtime_environment:
