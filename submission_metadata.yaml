@@ -2,7 +2,7 @@ team_name: H2S
 participant_id: team_h2s
 submission_file: outputs/team_h2s.csv
 github_repo: https://github.com/preethivardhan19/redrob-ai
-sandbox_link: TODO_ADD_SANDBOX_LINK
+sandbox_link: https://huggingface.co/spaces/Preethivardhan/redrob-ai/tree/main
 approach_deck_pdf: outputs/redrob_ranker_approach.pdf
 ranking_runtime_environment:
   language: Python 3
